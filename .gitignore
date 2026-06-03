@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+*.pyc
+.env
+config.py
+tracker.db
